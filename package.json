@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "minify": "terser src/lanislide.js -o lanislide.min.js && csso src/lanislide.css -o lanislide.min.css"
+  },
+  "dependencies": {
+    "csso-cli": "^4.0.2",
+    "terser": "^5.43.1"
+  }
+}

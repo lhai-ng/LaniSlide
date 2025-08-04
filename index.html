@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LaniSlide</title>
+    <link rel="stylesheet" href="src/lanislide.css">
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .lanislide-slide {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .slide-1 {
+            background: bisque;
+        }
+
+        .slide-2 {
+            background: palegreen;
+        }
+
+        .slide-3 {
+            background: paleturquoise;
+        }
+
+        .slide-4 {
+            background: palevioletred;
+        }
+
+        .slide-5 {
+            background: lightsalmon;
+        }
+
+        .slide-6 {
+            background: lightseagreen;
+        }
+    </style>
+</head>
+<body>
+    <div id="my-slider" class="lanislide-wrapper">
+        <div class="slide-1">Slide 1</div>
+        <div class="slide-2">Slide 2</div>
+        <div class="slide-3">Slide 3</div>
+        <div class="slide-4">Slide 4</div>
+        <div class="slide-5">Slide 5</div>
+        <div class="slide-6">Slide 6</div>
+    </div>
+    <!-- <div>
+        <button class="slide-prev">Prev</button>
+        <button class="slide-next">Next</button>
+    </div> -->
+    <script src="src/lanislide.js"></script>
+    <script>
+        const slide = new LaniSlide('#my-slider', {
+            items: 1,
+            autoplay: true,
+            speed: 300,
+            // prevButton: '.slide-prev',
+            // nextButton: '.slide-next',
+            
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+.lanislide-wrapper {
+    width: 100%;
+    overflow: hidden;
+}
+
+.lanislide-content {
+    position: relative;
+}
+
+.lanislide-track {
+    display: flex;
+}
+
+.lanislide-prev, .lanislide-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    outline: none;
+    padding: 5px;
+    background: darkmagenta;
+    color: white;
+    cursor: pointer;
+}
+
+.lanislide-prev {
+    left: 10px;
+}
+
+.lanislide-next {
+    right: 10px;
+}
+
+.lanislide-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.lanislide-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: none;
+    background: #ccc;
+}
+
+.lanislide-dot.active {
+    background: #333;
+}
